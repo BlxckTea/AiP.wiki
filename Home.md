@@ -13,5 +13,5 @@ Welcome to the AiP wiki!<br>
 <br><br>
 ### 계정 관리<br>
 > [KT API LINK CONSOLE](https://apilink.kt.co.kr/sdpapply/console/index.do)<br>
-> ID : switkid9<br>
+> ID : <br>
 > PW : Aip0120!<br>
